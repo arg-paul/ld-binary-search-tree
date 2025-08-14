@@ -37,36 +37,11 @@ export class BinarySearchTree {
   }
 
   insert(key: any, data: any) {
-    if (!this.root) {
-      this.root = new TreeNode(key, data);
-      return;
-    }
 
-    let current = this.root;
-
-    while (true) {
-      const comparison = this.comparator(key, current.key);
-
-      const direction = comparison === LESS_THAN ? "left" : "right";
-      if (current[direction] === null) {
-        current[direction] = new TreeNode(key, data);
-        return;
-      }
-      current = current[direction];
-    }
   }
 
   search(key: any) {
-    let current = this.root;
 
-    while (current) {
-      if (current.key === key) {
-        return current.data;
-      }
-      const comparison = this.comparator(key, current.key);
-      current = comparison === LESS_THAN ? current.left : current.right;
-    }
-    return "Not Found";
   }
 
   delete(key: any) {}
