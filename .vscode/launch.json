@@ -1,0 +1,22 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:ld-binary-search-trees}/swift",
+      "name": "Debug ld-binary-search-trees (swift)",
+      "program": "${workspaceFolder:ld-binary-search-trees}/swift/.build/debug/ld-binary-search-trees",
+      "preLaunchTask": "swift: Build Debug ld-binary-search-trees (swift)"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:ld-binary-search-trees}/swift",
+      "name": "Release ld-binary-search-trees (swift)",
+      "program": "${workspaceFolder:ld-binary-search-trees}/swift/.build/release/ld-binary-search-trees",
+      "preLaunchTask": "swift: Build Release ld-binary-search-trees (swift)"
+    }
+  ]
+}
